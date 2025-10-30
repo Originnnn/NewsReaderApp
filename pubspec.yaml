@@ -1,0 +1,31 @@
+name: news_reader_app
+description: A Flutter news reader application with REST API integration.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP client để gọi API
+  http: ^1.1.0
+  
+  # Để mở link trong trình duyệt
+  url_launcher: ^6.2.1
+  
+  # Hiển thị hình ảnh từ URL
+  cached_network_image: ^3.3.0
+  
+  # Icon đẹp
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
